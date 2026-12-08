@@ -40,7 +40,7 @@ services:
       - '/openlmis-auth-ui'
 
   fulfillment-ui:
-    image: openlmis/fulfillment-ui:6.2.0
+    image: openlmis/fulfillment-ui:6.3.0-OLMIS-8457
     volumes:
       - '/openlmis-fulfillment-ui'
 
