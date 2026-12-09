@@ -61,7 +61,8 @@
                     <!-- <th>{{'proofOfDeliveryView.quantityReturned' | message}}</th> -->
                     <th>{{'proofOfDeliveryView.quantityRejected' | message}}</th>
                     <!-- ODRC-87 Stock returned over POD process - ENDS HERE -->
-                    <th>{{'proofOfDeliveryView.rejectionReason' | message}}</th>
+                    <!-- RDC customization ODRC-158: wider rejection reason column -->
+                    <th class="pod-rejection-reason">{{'proofOfDeliveryView.rejectionReason' | message}}</th>
                     <th>{{'proofOfDeliveryView.notes' | message}}</th>
                 </tr>
             </thead>
@@ -125,7 +126,7 @@
                         </div>
                     </td>
                     <td>{{fulfillingLineItem.quantityRejected}}</td>
-                    <td ng-if="vm.canEdit">
+                    <td ng-if="vm.canEdit" class="pod-rejection-reason">
                         <select ng-model="fulfillingLineItem.rejectionReasonId"
                             ng-options="reason.id as reason.name for reason in vm.reasons"
                             openlmis-invalid="{{fulfillingLineItem.validate().rejectionReasonId | message}}">
