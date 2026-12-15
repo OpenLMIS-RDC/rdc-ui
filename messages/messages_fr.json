@@ -141,6 +141,7 @@
   "requisition.columnDescription.orderable.fullProductName": "Nom principal du produit.",
   "requisition.columnDescription.totalCost": "Coût total du produit en fonction de la quantité demandée. Sera vide si le prix n’est pas défini.",
 
+  "adminRoleForm.manufacturersManage": "Gérer les fabricants",
   "adminManufacturerList.manufacturers": "Fabricants",
   "adminManufacturerList.add": "Ajouter un fabricant",
   "adminManufacturerList.noManufacturers": "Aucun fabricant trouvé.",
