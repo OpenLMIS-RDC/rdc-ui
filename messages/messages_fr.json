@@ -139,5 +139,24 @@
   "requisition.columnDescription.totalConsumedQuantity": "Quantité dispensée/consommée au cours de la période de rapport. Suivant l’unité choisie (conditionnement ou doses/unité de gestion).",
   "requisition.columnDescription.totalRequirement": "Besoin en produit pour tous les patients.",
   "requisition.columnDescription.orderable.fullProductName": "Nom principal du produit.",
-  "requisition.columnDescription.totalCost": "Coût total du produit en fonction de la quantité demandée. Sera vide si le prix n’est pas défini."
+  "requisition.columnDescription.totalCost": "Coût total du produit en fonction de la quantité demandée. Sera vide si le prix n’est pas défini.",
+
+  "adminManufacturerList.manufacturers": "Fabricants",
+  "adminManufacturerList.add": "Ajouter un fabricant",
+  "adminManufacturerList.noManufacturers": "Aucun fabricant trouvé.",
+  "adminManufacturerEdit.addManufacturer.title": "Ajouter un fabricant",
+  "adminManufacturerEdit.editManufacturer.title": "Modifier le fabricant : \"${manufacturer}\"",
+  "adminManufacturerEdit.email": "Adresse e-mail",
+  "adminManufacturerEdit.save.question": "Voulez-vous enregistrer ce fabricant ?",
+  "adminManufacturerEdit.create.question": "Voulez-vous créer ce fabricant ?",
+  "adminManufacturerEdit.save.success": "Fabricant enregistré avec succès",
+  "adminManufacturerEdit.create.success": "Fabricant créé avec succès",
+  "adminManufacturerEdit.save.failure": "Échec de l’enregistrement du fabricant",
+  "adminManufacturerEdit.create.failure": "Échec de la création du fabricant",
+  "adminManufacturerEdit.notFound": "Fabricant introuvable",
+  "adminOrderableEdit.manufacturer": "Fabricant",
+  "adminOrderableEdit.genericProduct": "Produit générique",
+  "adminOrderableEdit.genericProductManufacturerNote": "Le fabricant est défini sur les produits de marque de ce produit générique.",
+  "referencedataManufacturer.countryUnknown": "Pays inconnu, veuillez le mettre à jour",
+  "referencedataManufacturer.notCachedOfflineError": "Les fabricants ne sont pas disponibles hors ligne. Ouvrez d’abord Administration > Fabricants en ligne."
 }
