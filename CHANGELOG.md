@@ -1,5 +1,6 @@
 1.0.3 (WIP)
 =================
+* [ODRC-175](https://openlmis.atlassian.net/browse/ODRC-175) Upgrade referencedata-ui to 5.7.2-SNAPSHOT (manufacturer management)
 
 1.0.2 / 2026-12-11
 =================
