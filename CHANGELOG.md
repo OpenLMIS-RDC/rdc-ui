@@ -1,4 +1,8 @@
-1.0.2-OLMIS-8457 (preview version for testing) / 2026-12-08
+1.0.3 (WIP)
+* [ODRC-175](https://openlmis.atlassian.net/browse/ODRC-175) Upgrade referencedata-ui to 5.7.2-SNAPSHOT (manufacturer management)
+* [ODRC-168](https://openlmis.atlassian.net/browse/ODRC-168) Show the requisition code: upgrade requisition-ui to 7.1.2-SNAPSHOT
+
+1.0.2 / 2026-12-11
 =================
 * [ODRC-158](https://openlmis.atlassian.net/browse/ODRC-158) Proof of Delivery view header French translations
 * [ODRC-148](https://openlmis.atlassian.net/browse/ODRC-148) Report dates cannot be later than today

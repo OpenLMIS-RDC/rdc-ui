@@ -1,0 +1,8 @@
+// RDC customization ODRC-158: the rejection reason (Motif de l'écart) column was too narrow to read the reason
+#proof-of-delivery-form .pod-rejection-reason {
+    min-width: 16em;
+
+    select {
+        width: 100%;
+    }
+}
