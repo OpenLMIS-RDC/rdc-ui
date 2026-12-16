@@ -22,6 +22,11 @@
             <select id="status"
                     ng-model="vm.status"
                     ng-options="status as status.name for status in vm.orderStatuses track by status.value"></select>
+            <label ng-if="vm.showTypes" for="type">{{'orderView.type' | message}}</label>
+            <select ng-if="vm.showTypes"
+                    id="type"
+                    ng-model="vm.type"
+                    ng-options="type as type.name for type in vm.orderTypes track by type.value"></select>
             <label for=periodStartDate>{{'orderView.periodStart' | message}}</label>
             <input id="periodStartDate" type="date" ng-model="vm.periodStartDate" max-date="vm.periodEndDate"/>
             <label for=periodEndDate>{{'orderView.periodEnd' | message}}</label>
@@ -41,6 +46,7 @@
                     <th>{{'orderView.startDate' | message}}</th>
                     <th>{{'orderView.endDate' | message}}</th>
                     <th>{{'orderView.status' | message}}</th>
+                    <th ng-if="vm.showTypes">{{'orderView.type' | message}}</th>
                     <th>{{'orderView.emergency' | message}}</th>
                     <th>{{'orderView.createdDate' | message}}</th>
                     <th>{{'orderView.lastUpdated' | message}}</th>
@@ -58,6 +64,7 @@
                     <td>{{order.processingPeriod.startDate | openlmisDate}}</td>
                     <td>{{order.processingPeriod.endDate | openlmisDate}}</td>
                     <td>{{order.status}}</td>
+                    <td ng-if="vm.showTypes">{{'orderType.' + order.type | message}}</td>
                     <td class="col-emergency">
                         <i ng-class="{'icon-ok': order.emergency}"></i>
                     </td>
@@ -81,7 +88,7 @@
                         </button>
                         <button ng-if="order.status === 'CREATING'"
                                 class="order-edit"
-                                ng-click="vm.redirectToOrderEdit(order.id)">
+                                ng-click="vm.redirectToOrderEdit(order)">
                             {{ 'orderView.edit' | message }}
                         </button>
                     </td>
