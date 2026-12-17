@@ -24,5 +24,9 @@
   "shipmentView.orderQuantity": "كمية الطلب (بالعبوات)",
   "shipmentView.orderQuantityInDoses": "كمية الطلب (بالجرعات)",
   "proofOfDeliveryView.quantityShipped": "الكمية المشحونة (بالعبوات)",
-  "proofOfDeliveryView.quantityShippedInDoses": "الكمية المشحونة (بالجرعات)"
+  "proofOfDeliveryView.quantityShippedInDoses": "الكمية المشحونة (بالجرعات)",
+  "adminRoleForm.transfersView": "عرض عمليات النقل",
+  "adminRoleForm.transfersRequest": "طلب عمليات النقل",
+  "adminRoleForm.transfersSend": "إرسال عمليات النقل",
+  "adminRoleForm.transfersReceive": "استلام عمليات النقل"
 }

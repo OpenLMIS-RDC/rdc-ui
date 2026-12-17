@@ -45,5 +45,10 @@
   "stockConstants.stage1": "Fase 1",
   "stockConstants.stage2": "Fase 2",
   "stockConstants.stage3": "Fase 3",
-  "stockConstants.stage4": "Fase 4"
+  "stockConstants.stage4": "Fase 4",
+
+  "adminRoleForm.transfersView": "Ver transferências",
+  "adminRoleForm.transfersRequest": "Pedir transferências",
+  "adminRoleForm.transfersSend": "Enviar transferências",
+  "adminRoleForm.transfersReceive": "Receber transferências"
 }
