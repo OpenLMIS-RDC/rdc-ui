@@ -53,5 +53,10 @@
   "stockConstants.stage4": "Stage 4",
 
   "stockCard.adjustment": "Quantity",
-  "stockCard.soh": "Stock on Hand"
+  "stockCard.soh": "Stock on Hand",
+
+  "adminRoleForm.transfersView": "View transfers",
+  "adminRoleForm.transfersRequest": "Request transfers",
+  "adminRoleForm.transfersSend": "Send transfers",
+  "adminRoleForm.transfersReceive": "Receive transfers"
 }

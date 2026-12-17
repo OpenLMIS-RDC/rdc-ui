@@ -142,6 +142,10 @@
   "requisition.columnDescription.totalCost": "Coût total du produit en fonction de la quantité demandée. Sera vide si le prix n’est pas défini.",
 
   "adminRoleForm.manufacturersManage": "Gérer les fabricants",
+  "adminRoleForm.transfersView": "Voir les transferts",
+  "adminRoleForm.transfersRequest": "Demander des transferts",
+  "adminRoleForm.transfersSend": "Envoyer des transferts",
+  "adminRoleForm.transfersReceive": "Recevoir des transferts",
   "adminManufacturerList.manufacturers": "Fabricants",
   "adminManufacturerList.add": "Ajouter un fabricant",
   "adminManufacturerList.noManufacturers": "Aucun fabricant trouvé.",
