@@ -2,6 +2,7 @@
 * [ODRC-175](https://openlmis.atlassian.net/browse/ODRC-175) Upgrade referencedata-ui to 5.7.2-SNAPSHOT (manufacturer management)
 * [ODRC-168](https://openlmis.atlassian.net/browse/ODRC-168) Show the requisition code: upgrade requisition-ui to 7.1.2-SNAPSHOT
 * [ODRC-199](https://openlmis.atlassian.net/browse/ODRC-199) Reports open when a filter value has special characters such as [, & or + (override of report-ui)
+* [ODRC-201](https://openlmis.atlassian.net/browse/ODRC-201) Names of the transfer rights (View, Request, Send and Receive transfers) on the role screens, in all five languages
 
 1.0.2 / 2026-12-11
 =================
