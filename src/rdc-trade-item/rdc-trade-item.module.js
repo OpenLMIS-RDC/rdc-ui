@@ -23,6 +23,6 @@
     * @description
     * RDC Trade Item functions module
     */
-    angular.module('rdc-trade-item', ['openlmis-repository']);
+    angular.module('rdc-trade-item', ['openlmis-repository', 'referencedata-trade-item']);
 
 })();
