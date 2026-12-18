@@ -26,7 +26,8 @@
             <strong>{{'proofOfDeliveryView.orderDate' | message}}</strong>
             {{vm.order.createdDate | openlmisDatetime}}
         </li>
-        <li>
+        <!-- RDC customization: no Reporting Period row for orders without a period (transfers, requisition-less orders) -->
+        <li ng-if="vm.order.processingPeriod">
             <strong>{{'proofOfDeliveryView.reportingPeriod' | message}}</strong>
             {{vm.order.processingPeriod | period}}
         </li>

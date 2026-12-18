@@ -3,6 +3,7 @@
 * [ODRC-168](https://openlmis.atlassian.net/browse/ODRC-168) Show the requisition code: upgrade requisition-ui to 7.1.2-SNAPSHOT
 * [ODRC-199](https://openlmis.atlassian.net/browse/ODRC-199) Reports open when a filter value has special characters such as [, & or + (override of report-ui)
 * [ODRC-201](https://openlmis.atlassian.net/browse/ODRC-201) Names of the transfer rights (View, Request, Send and Receive transfers) on the role screens, in all five languages
+* [ODRC-180](https://openlmis.atlassian.net/browse/ODRC-180) Proof of Delivery view leaves out the Reporting Period for orders without a processing period (transfers, requisition-less orders) instead of showing the raw template text
 
 1.0.2 / 2026-12-11
 =================
