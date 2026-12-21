@@ -1,3 +1,6 @@
+1.0.4 (WIP)
+=================
+
 1.0.3 / 2026-12-21
 =================
 * [ODRC-128](https://openlmis.atlassian.net/browse/ODRC-128) Transfers between facilities: Transfers, Request Transfer and Reallocate Stock pages under Stock Management (fulfillment-ui 6.3.0-RDC1, `showTransfers` on), with French labels
