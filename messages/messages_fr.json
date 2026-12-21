@@ -43,6 +43,10 @@
   "requisitionView.geographicZone": "Unité d’organisation",
   "requisitionView.createdDate": "Date de création",
   "requisitionView.latestStatusChange": "Dernier changement de statut",
+  "requisitionView.code": "Code de la réquisition",
+  "requisitionSearch.code": "Code de la réquisition",
+  "requisitionApproval.code": "Code de la réquisition",
+  "requisitionConvertToOrder.code": "Code de la réquisition",
 
   "adminLotList.addLot": "Ajouter un lot",
   "adminLotAdd.addLot": "Ajouter un lot",
