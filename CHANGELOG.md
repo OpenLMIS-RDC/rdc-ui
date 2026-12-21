@@ -1,6 +1,7 @@
 1.0.3 (WIP)
-* [ODRC-175](https://openlmis.atlassian.net/browse/ODRC-175) Upgrade referencedata-ui to 5.7.2-SNAPSHOT (manufacturer management)
-* [ODRC-168](https://openlmis.atlassian.net/browse/ODRC-168) Show the requisition code: upgrade requisition-ui to 7.1.2-SNAPSHOT
+* [ODRC-128](https://openlmis.atlassian.net/browse/ODRC-128) Transfers between facilities: Transfers, Request Transfer and Reallocate Stock pages under Stock Management (fulfillment-ui 6.3.0-RDC1, `showTransfers` on), with French labels
+* [ODRC-175](https://openlmis.atlassian.net/browse/ODRC-175) Upgrade referencedata-ui to 5.7.2-RDC1 (manufacturer management)
+* [ODRC-168](https://openlmis.atlassian.net/browse/ODRC-168) Show the requisition code: upgrade requisition-ui to 7.1.2-RDC1
 * [ODRC-199](https://openlmis.atlassian.net/browse/ODRC-199) Reports open when a filter value has special characters such as [, & or + (override of report-ui)
 * [ODRC-201](https://openlmis.atlassian.net/browse/ODRC-201) Names of the transfer rights (View, Request, Send and Receive transfers) on the role screens, in all five languages
 * [ODRC-180](https://openlmis.atlassian.net/browse/ODRC-180) Proof of Delivery view leaves out the Reporting Period for orders without a processing period (transfers, requisition-less orders) instead of showing the raw template text

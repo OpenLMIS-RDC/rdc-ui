@@ -40,12 +40,12 @@ services:
       - '/openlmis-auth-ui'
 
   fulfillment-ui:
-    image: openlmis/fulfillment-ui:6.3.0-OLMIS-8457
+    image: openlmis/fulfillment-ui:6.3.0-RDC1
     volumes:
       - '/openlmis-fulfillment-ui'
 
   referencedata-ui:
-    image: openlmis/referencedata-ui:5.7.2-SNAPSHOT
+    image: openlmis/referencedata-ui:5.7.2-RDC1
     volumes:
       - '/openlmis-referencedata-ui'
 
@@ -55,7 +55,7 @@ services:
       - '/openlmis-report-ui'
 
   requisition-ui:
-    image: openlmis/requisition-ui:7.1.2-SNAPSHOT
+    image: openlmis/requisition-ui:7.1.2-RDC1
     volumes:
       - '/openlmis-requisition-ui'
 
